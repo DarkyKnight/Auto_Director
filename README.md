@@ -22,3 +22,7 @@ AutoDirector is an end-to-end multi-agent AI pipeline that transforms a single-s
    ```text
    GEMINI_API_KEY=your_gemini_key_here
    HUGGINGFACE_API_KEY=your_huggingface_key_here
+
+## 📺 Project Demo Video
+Click the link below to watch the full walkthrough of the AutoDirector pipeline:
+[**Watch the Demo Video on Google Drive**](https://drive.google.com/drive/folders/1ZNkD_3ZwPZ4YmdKxESsjM4tpUbOA-xqE?usp=drive_link)
